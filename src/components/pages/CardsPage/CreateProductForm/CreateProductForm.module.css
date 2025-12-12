@@ -1,0 +1,46 @@
+.formCont{
+    display: flex;
+    width: 90vw;
+    margin: 0 auto;
+}
+.form{
+    width: 600px;
+    border: 1px solid #0F303F;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    padding-left: 50px;
+}
+
+label{
+     font-family: "Inter", sans-serif;
+     color: #0F303F;
+    font-size: 15px;
+    padding-bottom: 5px;
+    padding-top: 10px;
+    display: flex;
+    align-items: start;
+}
+.formH2{
+    font-family: "Cormorant", serif;
+    color: #0F303F;
+    font-size: 25px;
+    padding-left: 50px;
+    margin-bottom: 20px;
+    margin-top: 10px;
+}
+
+button{
+    border: 1px solid #0F303F;
+    border-radius: 20px;
+    background-color: transparent;
+    width: 150px;
+    height: 25px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
